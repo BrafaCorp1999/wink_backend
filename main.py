@@ -48,6 +48,8 @@ from routers.analyze_clothes_web import router as analyze_clothes_web_router
 from routers.generate_try_on import router as generate_tryon_router
 from routers.generate_try_on_web import router as generate_tryon_web_router
 
+import utils.transport
+import utils.session
 # =========================
 # Register routers
 # =========================
